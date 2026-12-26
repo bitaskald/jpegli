@@ -1,0 +1,9 @@
+ff8d743aaba05b3014f17e5475e576242fa979fc testdata https://github.com/libjxl/testdata
+6910c9d9165801d8827d628cb72eb7ea9dd538c5 third_party/googletest https://github.com/google/googletest
+271a9a0ed9de1232d9117f1572c3fe28f8542ec1 third_party/highway https://github.com/google/highway
+5176347635785e53ee5cee92328f76fda766ecc6 third_party/lcms https://github.com/mm2/Little-CMS
+8ecba3647edb6dd940463fedf38ca33a8e2a73d1 third_party/libjpeg-turbo https://github.com/libjpeg-turbo/libjpeg-turbo.git
+872555f4ba910252783af1507f9e7fe1653be252 third_party/libpng https://github.com/glennrp/libpng.git
+94e0df6d0f8b44228de5be0ff35efb9f946a13c9 third_party/sjpeg https://github.com/webmproject/sjpeg.git
+96d9171c94b937a1b5f0293de7309ac16311b722 third_party/skcms https://github.com/google/skcms
+51b7f2abdade71cd9bb0e7a373ef2610ec6f9daf third_party/zlib https://github.com/madler/zlib.git

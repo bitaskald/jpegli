@@ -1,0 +1,25 @@
+# Build output directories
+/build
+/build*
+/bazel*
+
+# clangd
+.cache
+
+# The downloaded corpora files for benchmark.
+/third_party/corpora
+
+# Output plots
+tools/benchmark/metrics/plots
+tools/benchmark/metrics/results.csv
+
+# Pinned dependency checkouts managed by deps.sh
+/testdata/
+/third_party/googletest/
+/third_party/highway/
+/third_party/lcms/
+/third_party/libjpeg-turbo/
+/third_party/libpng/
+/third_party/sjpeg/
+/third_party/skcms/
+/third_party/zlib/
